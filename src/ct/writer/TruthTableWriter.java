@@ -1,7 +1,7 @@
 // TruthTableWriter.java
-package main.java.writer;
+package ct.writer;
 
-import main.java.model.TruthTable;
+import ct.model.TruthTable;
 
 import java.io.IOException;
 import java.nio.file.Path;

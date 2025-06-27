@@ -1,6 +1,9 @@
-package main.java.factory;
+package ct.factory;
 
-import main.java.parser.*;
+
+import ct.parser.CsvParser;
+import ct.parser.MarkdownParser;
+import ct.parser.TruthTableParser;
 
 public class ParserFactory {
 

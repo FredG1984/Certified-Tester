@@ -1,8 +1,8 @@
 // MarkdownWriter.java
-package main.java.writer;
+package ct.writer;
 
-import main.java.model.TruthTable;
-import main.java.model.ConditionRow;
+import ct.model.TruthTable;
+import ct.model.ConditionRow;
 
 import java.io.IOException;
 import java.nio.file.*;

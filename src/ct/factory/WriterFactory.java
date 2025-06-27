@@ -1,8 +1,10 @@
-package main.java.factory;
+package ct.factory;
 
-import main.java.writer.*;
 
 import java.nio.file.Path;
+import ct.writer.CsvWriter;
+import ct.writer.MarkdownWriter;
+import ct.writer.TruthTableWriter;
 
 public class WriterFactory {
 

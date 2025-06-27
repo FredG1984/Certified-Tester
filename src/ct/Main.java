@@ -10,17 +10,13 @@ import ct.model.TruthTable;
 import ct.parser.ParseException;
 import ct.parser.TruthTableParser;
 
-import ct.coverage.*;
-import ct.model.*;
-import ct.parser.*;
-import ct.factory.*;
 import java.nio.file.*;
 import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
         // Datei aus resources wählen (z.B. ex3.md)
-        String filename = args.length > 0 ? args[0] : "ex3.md";
+        String filename = args.length > 0 ? args[0] : "ex9.md";
         Path file = Paths.get("resources", filename);
 
         // Coverage-Strategie wählen
@@ -30,6 +26,7 @@ public class Main {
             // Passenden Parser ermitteln und Datei parsen
             TruthTableParser parser = ParserFactory.getParser(file.toString());
             TruthTable table = parser.parse(file);
+            table.validate();
 
             // Strategie anwenden
             List<ConditionRow> selected = strategy.selectTestCases(table);

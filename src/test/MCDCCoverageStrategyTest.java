@@ -1,4 +1,6 @@
 
+import ct.coverage.CoverageStrategy;
+import ct.coverage.SimpleCoverageStrategy;
 import ct.factory.ParserFactory;
 import ct.parser.ParseException;
 import ct.parser.TruthTableParser;
@@ -8,12 +10,40 @@ import ct.model.ConditionRow;
 import ct.model.TruthTable;
 
 import java.nio.file.Path;
+import java.nio.file.Paths;
 import java.util.*;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 
 class MCDCCoverageStrategyTest {
+
+    @Test
+    void testKeineDaten(){
+        String filename = "ex13.md";
+        Path file = Paths.get("resources", filename);
+
+        // Coverage-Strategie wählen
+        CoverageStrategy strategy = new SimpleCoverageStrategy(); // Oder new MCDCCoverageStrategy();
+        assertThrows(ParseException.class, ()->{
+
+            // Passenden Parser ermitteln und Datei parsen
+            TruthTableParser parser = ParserFactory.getParser(file.toString());
+            TruthTable table = parser.parse(file);
+            ;
+            table.validate();
+
+            // Strategie anwenden
+            List<ConditionRow> selected = strategy.selectTestCases(table);
+
+            // Ergebnis ausgeben
+            System.out.println("Selektierte Testfälle für " + filename + ":");
+            for (ConditionRow row : selected) {
+                System.out.println(row);
+            }
+
+        });
+    }
     //
 //    @Test
 //    void selectsPairsWithSingleDifferenceAndOutcomeChange() {

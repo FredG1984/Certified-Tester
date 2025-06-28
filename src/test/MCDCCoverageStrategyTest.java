@@ -19,31 +19,139 @@ import static org.junit.jupiter.api.Assertions.*;
 class MCDCCoverageStrategyTest {
 
     @Test
-    void testKeineDaten(){
+    void testNoData(){
         String filename = "ex13.md";
         Path file = Paths.get("resources", filename);
 
-        // Coverage-Strategie wählen
-        CoverageStrategy strategy = new SimpleCoverageStrategy(); // Oder new MCDCCoverageStrategy();
-        assertThrows(ParseException.class, ()->{
+        ParseException exception = assertThrows(ParseException.class, ()->{
+            // Passenden Parser ermitteln und Datei parsen
+            TruthTableParser parser = ParserFactory.getParser(file.toString());
+            TruthTable table = parser.parse(file);
+            table.validate();
+
+        },"Fehler: Versuch mit Daten zuarbeiten die nicht existieren");
+
+        assertTrue(exception.getMessage().contains("keine Datenzeilen"),
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
+    }
+
+    @Test
+    void testInvalidData(){
+        String filename = "ex10.md";
+        Path file = Paths.get("resources", filename);
+
+        ParseException exception = assertThrows(ParseException.class, ()->{
 
             // Passenden Parser ermitteln und Datei parsen
             TruthTableParser parser = ParserFactory.getParser(file.toString());
             TruthTable table = parser.parse(file);
-            ;
             table.validate();
 
-            // Strategie anwenden
-            List<ConditionRow> selected = strategy.selectTestCases(table);
-
-            // Ergebnis ausgeben
-            System.out.println("Selektierte Testfälle für " + filename + ":");
-            for (ConditionRow row : selected) {
-                System.out.println(row);
-            }
-
-        });
+        },"Fehler: Versuch mit ungültigen Daten zuarbeiten");
+        assertTrue(exception.getMessage().contains("Ungültiges Zeichen"),
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
     }
+
+    @Test
+    void testUncompleteTable1() {
+        Path file = Path.of("resources/ex8.md");
+        TruthTableParser parser = ParserFactory.getParser(file.toString());
+
+        ParseException exception = assertThrows(ParseException.class, () -> {
+            TruthTable table = parser.parse(file);
+            table.validate(); // Should fail due to duplicate row(s)
+        },"Fehler versucht mit unvollständige Tabelle zu arbeiten");
+
+        assertTrue(exception.getMessage().contains(" Spaltenanzahl 0"),
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
+    }
+
+    @Test
+    void testUncompleteTable2() {
+        Path file = Path.of("resources/ex14.md");
+        TruthTableParser parser = ParserFactory.getParser(file.toString());
+
+        ParseException exception = assertThrows(ParseException.class, () -> {
+            TruthTable table = parser.parse(file);
+            table.validate(); // Should fail due to duplicate row(s)
+        },"Fehler versucht mit unvollständige Tabelle zu arbeiten");
+
+        assertTrue(exception.getMessage().contains("Spaltenanzahl 3"),
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
+    }
+
+    @Test
+    void testUncompleteTable3() {
+        Path file = Path.of("resources/ex16.md");
+        TruthTableParser parser = ParserFactory.getParser(file.toString());
+
+        ParseException exception = assertThrows(ParseException.class, () -> {
+            TruthTable table = parser.parse(file);
+            table.validate(); // Should fail due to duplicate row(s)
+        },"Fehler versucht mit unvollständige Tabelle zu arbeiten");
+
+        assertTrue(exception.getMessage().contains("Spaltenanzahl 1"),
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
+    }
+
+    @Test
+    void testDublicateRowOnLable1() {
+        Path file = Path.of("resources/ex17.md");
+        TruthTableParser parser = ParserFactory.getParser(file.toString());
+
+        ParseException exception = assertThrows(ParseException.class, () -> {
+            TruthTable table = parser.parse(file);
+            table.validate(); // Should fail due to duplicate row(s)
+        },"Fehler versucht mit falsche Label zu arbeiten");
+
+        assertTrue(exception.getMessage().contains("Doppelte Zeile"),
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
+    }
+
+    @Test
+    void testDublicateRowOnLable2() {
+        Path file = Path.of("resources/ex18.md");
+        TruthTableParser parser = ParserFactory.getParser(file.toString());
+
+        ParseException exception = assertThrows(ParseException.class, () -> {
+            TruthTable table = parser.parse(file);
+            table.validate(); // Should fail due to duplicate row(s)
+        },"Fehler versucht mit falsche Label zu arbeiten");
+
+        assertTrue(exception.getMessage().contains("Doppelte Zeile"),
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
+    }
+
+
+
+    @Test
+    void testFailsOnDuplicateRowsInMiddle() {
+        Path file = Path.of("resources/ex12.md");
+        TruthTableParser parser = ParserFactory.getParser(file.toString());
+
+        ParseException exception = assertThrows(ParseException.class, () -> {
+            TruthTable table = parser.parse(file);
+            table.validate(); // Should fail due to duplicate row(s)
+        });
+        System.out.println("Check Message:"+exception.getMessage());
+        assertTrue(exception.getMessage().toLowerCase().contains("doppelte zeile"),
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
+    }
+
+    @Test
+    void testFailsOnDuplicateRowsOnTheEnd() {
+        Path file = Path.of("resources/ex11.md");
+        TruthTableParser parser = ParserFactory.getParser(file.toString());
+
+        ParseException exception = assertThrows(ParseException.class, () -> {
+            TruthTable table = parser.parse(file);
+            table.validate(); // Should fail due to duplicate row(s)
+        });
+
+        assertTrue(exception.getMessage().toLowerCase().contains("doppelte zeile"),
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
+    }
+
     //
 //    @Test
 //    void selectsPairsWithSingleDifferenceAndOutcomeChange() {
@@ -69,7 +177,7 @@ class MCDCCoverageStrategyTest {
         });
 
         assertTrue(exception.getMessage().toLowerCase().contains("doppelte zeile"),
-                "Fehlermeldung sollte auf doppelte Zeile hinweisen: " + exception.getMessage());
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
     }
 
 
@@ -84,7 +192,7 @@ class MCDCCoverageStrategyTest {
         });
 
         assertTrue(exception.getMessage().toLowerCase().contains("zeilen erwartet"),
-                "Fehlermeldung sollte auf fehlende Zeilenanzahl hinweisen: " + exception.getMessage());
+                "Fehlermeldung sollte hinweisen auf: " + exception.getMessage());
     }
 
     @Test
@@ -108,5 +216,7 @@ class MCDCCoverageStrategyTest {
                 .anyMatch(Boolean.TRUE::equals);
         assertTrue(anyT, "Mindestens ein Wert sollte true sein.");
     }
+
+
 
 }

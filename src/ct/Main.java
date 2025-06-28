@@ -16,7 +16,7 @@ import java.util.*;
 public class Main {
     public static void main(String[] args) {
         // Datei aus resources wählen (z.B. ex3.md)
-        String filename = args.length > 0 ? args[0] : "test_0andtAsValues.md";
+        String filename = args.length > 0 ? args[0] : "ex17.md";
         Path file = Paths.get("resources", filename);
 
         // Coverage-Strategie wählen

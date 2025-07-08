@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="72a2e24e-2168-46d1-afbc-f453b4ae44c9" name="Changes" comment="Weitere Tests Dublikate und Ungültige Werte" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitLabMergeRequestFiltersHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPENED&quot;,
+    &quot;assignee&quot;: {
+      &quot;type&quot;: &quot;org.jetbrains.plugins.gitlab.mergerequest.ui.filters.GitLabMergeRequestsFiltersValue.MergeRequestsMemberFilterValue.MergeRequestsAssigneeFilterValue&quot;,
+      &quot;username&quot;: &quot;infwjw622&quot;,
+      &quot;fullname&quot;: &quot;Fred Oforigambrah&quot;
+    }
+  }
+}</component>
+  <component name="GitLabMergeRequestsSettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;first&quot;: &quot;https://git.haw-hamburg.de/infwoq379/ct_a3.git&quot;,
+    &quot;second&quot;: &quot;4dc403c3-0665-42fc-aceb-39e66476ba7b&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2z5ktvrk0hEeEtLtoPPgYflwyAH" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testAllowsSymbolTand0.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testAllowsSymbolTand0_2.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testDublicateRowOnLable1.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testDublicateRowOnLable2.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testDublicateRowOnLable3.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testFailsOnDuplicateRows.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testFailsOnDuplicateRowsInMiddle.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testFailsOnDuplicateRowsOnTheEnd.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testFailsOnTooFewRows.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testInvalidData.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testKeineDaten.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testNoData.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testUncompleteTable.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testUncompleteTable1.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testUncompleteTable2.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testUncompleteTable3.executor": "Run",
+    "JUnit.MCDCCoverageStrategyTest.testprarameter.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/Lenovo/IdeaProjects/ct_a3",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Lenovo\IdeaProjects\ct_a3\resources" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.MCDCCoverageStrategyTest.testDublicateRowOnLable2">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ct.Main" />
+      <module name="ct_a3" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ct.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MCDCCoverageStrategyTest.testDublicateRowOnLable1" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="ct_a3" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="MCDCCoverageStrategyTest" />
+      <option name="METHOD_NAME" value="testDublicateRowOnLable1" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MCDCCoverageStrategyTest.testDublicateRowOnLable2" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="ct_a3" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="MCDCCoverageStrategyTest" />
+      <option name="METHOD_NAME" value="testDublicateRowOnLable2" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MCDCCoverageStrategyTest.testDublicateRowOnLable3" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="ct_a3" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="MCDCCoverageStrategyTest" />
+      <option name="METHOD_NAME" value="testDublicateRowOnLable3" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MCDCCoverageStrategyTest.testFailsOnDuplicateRowsOnTheEnd" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="ct_a3" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="MCDCCoverageStrategyTest" />
+      <option name="METHOD_NAME" value="testFailsOnDuplicateRowsOnTheEnd" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.MCDCCoverageStrategyTest.testDublicateRowOnLable2" />
+        <item itemvalue="JUnit.MCDCCoverageStrategyTest.testDublicateRowOnLable1" />
+        <item itemvalue="JUnit.MCDCCoverageStrategyTest.testDublicateRowOnLable3" />
+        <item itemvalue="Application.Main" />
+        <item itemvalue="JUnit.MCDCCoverageStrategyTest.testFailsOnDuplicateRowsOnTheEnd" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.25410.129" />
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-IU-251.25410.129" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="72a2e24e-2168-46d1-afbc-f453b4ae44c9" name="Changes" comment="" />
+      <created>1751028540300</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1751028540300</updated>
+      <workItem from="1751028541401" duration="3756000" />
+      <workItem from="1751140281113" duration="10827000" />
+      <workItem from="1751375456287" duration="1987000" />
+      <workItem from="1751609905202" duration="299000" />
+      <workItem from="1751808187110" duration="739000" />
+      <workItem from="1751893855100" duration="595000" />
+    </task>
+    <task id="LOCAL-00001" summary="Neuer Test KeineDaten vorhanden">
+      <option name="closed" value="true" />
+      <created>1751030521687</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1751030521687</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Weitere Tests Dublikate und Ungültige Werte">
+      <option name="closed" value="true" />
+      <created>1751150655724</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1751150655724</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Neuer Test KeineDaten vorhanden" />
+    <MESSAGE value="Weitere Tests Dublikate und Ungültige Werte" />
+    <option name="LAST_COMMIT_MESSAGE" value="Weitere Tests Dublikate und Ungültige Werte" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/ct/parser/MarkdownParser.java</url>
+          <line>25</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/ct_a3$Main.ic" NAME="Main Coverage Results" MODIFIED="1751149041146" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>ct.*</FILTER>
+    </SUITE>
+  </component>
+</project>
